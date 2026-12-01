@@ -52,12 +52,12 @@ const pilotCourts = [
 const roadmap = [
   {
     when: 'Now',
-    text: 'Building core workflows and testing them with pilot court staff.',
+    text: 'Live with pilot courts for eviction, civil traffic, and adult name change cases. We are improving the portal based on how people use it.',
     border: 'border-green-600',
   },
   {
     when: 'Next',
-    text: 'Public launch with pilot courts for eviction, civil traffic, and adult name change cases, late 2026 to early 2027.',
+    text: 'Refining workflows and content with our pilot courts, and sharing what we learn.',
     border: 'border-gray-400',
   },
   {
@@ -119,8 +119,8 @@ export default function LitigantPortal({ allPostsData }) {
                 Where things stand
               </p>
               <p className="text-lg text-gray-800">
-                The Litigant Portal is not yet available to the public. We are building and testing
-                it with our pilot court partners.
+                The Litigant Portal is live. Our pilot court partners now offer it to the public, and
+                we are continuing to improve it with their feedback.
               </p>
             </div>
           </section>
@@ -295,7 +295,7 @@ export default function LitigantPortal({ allPostsData }) {
             <div className="py-16 md:py-20 flex flex-col gap-10">
               <SectionIntro id="pilots-heading" title="Pilot courts">
                 <p>
-                  We are developing the Litigant Portal with four pilot courts in four states. Each
+                  The Litigant Portal is live with four pilot courts in four states. Each
                   provides the subject-matter expertise and content for its portal.
                 </p>
               </SectionIntro>

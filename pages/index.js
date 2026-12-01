@@ -294,7 +294,7 @@ export default function Home({ allPostsData }) {
                 <p>
                   A guide through civil court for people who show up alone. Court-reviewed,
                   interactive workflows help self-represented litigants understand their rights,
-                  prepare the correct forms, and act on their decisions. Now piloting with four
+                  prepare the correct forms, and act on their decisions. Now live with four
                   courts.
                 </p>
               </GridListItem>

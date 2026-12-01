@@ -73,7 +73,7 @@ export default function JusticeInitiatives({ allPostsData }) {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <Card as="article">
                 <div className="flex flex-wrap gap-2">
-                  <StatusBadge variant="piloting">Now Piloting</StatusBadge>
+                  <StatusBadge variant="available">Now Live</StatusBadge>
                   <StatusBadge variant="award">2025 AWS Imagine Grant winner</StatusBadge>
                 </div>
                 <h3 className="text-2xl font-semibold text-gray-900">Litigant Portal</h3>
@@ -84,7 +84,7 @@ export default function JusticeInitiatives({ allPostsData }) {
                   correct forms, and act on their decisions. It is grounded in real law, fully
                   usable with or without AI, mobile first, accessible, and open source. We host the
                   platform; partner courts link to it from their websites, lend their name and
-                  branding, and provide the content. We are developing it now with four pilot
+                  branding, and provide the content. It is now live with four pilot
                   courts.
                 </p>
                 <Link
