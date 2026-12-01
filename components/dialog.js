@@ -26,6 +26,8 @@ function parseLocalDate(isoDate, endOfDay = false) {
  * - `hideForDays` is how long the dialog stays hidden after being dismissed.
  * - `children` is a function that receives a `dismiss` callback for the content's
  *   own close button. Only that dismissal is remembered for `hideForDays`.
+ *   Closing it any other way (Esc, clicking outside) hides it for the rest of
+ *   the visit (the browser tab's session).
  * - `extraClasses` styles the dialog panel and `padding` overrides its default padding.
  */
 export function CampaignDialog({
@@ -49,11 +51,28 @@ export function CampaignDialog({
       // Storage can be unavailable (e.g. blocked cookies); show the dialog anyway.
     }
     if (dismissedAt && (now - parseInt(dismissedAt, 10)) / MS_PER_DAY < hideForDays) return;
+    let closedThisVisit = null;
+    try {
+      closedThisVisit = sessionStorage.getItem(storageKey);
+    } catch (e) {
+      // Same as above.
+    }
+    if (closedThisVisit) return;
     setIsOpen(true);
   }, [start, end, storageKey, hideForDays]);
 
-  // Only an explicit close (e.g. the × button) is remembered. Esc and backdrop
-  // clicks just close it for now: those are easy to do by mistake.
+  // Esc and backdrop clicks are easy to do by mistake, so they only hide the
+  // dialog for the rest of this visit instead of for `hideForDays`.
+  const closeForVisit = () => {
+    setIsOpen(false);
+    try {
+      sessionStorage.setItem(storageKey, '1');
+    } catch (e) {
+      // Nothing to do: the dialog will show again on the next page.
+    }
+  };
+
+  // An explicit close (e.g. the × button) hides it for `hideForDays`.
   const dismiss = () => {
     setIsOpen(false);
     try {
@@ -64,7 +83,7 @@ export function CampaignDialog({
   };
 
   return (
-    <Dialog extraClasses={extraClasses} padding={padding} isOpen={isOpen} setIsOpen={setIsOpen}>
+    <Dialog extraClasses={extraClasses} padding={padding} isOpen={isOpen} setIsOpen={closeForVisit}>
       {children(dismiss)}
     </Dialog>
   );
@@ -76,7 +95,8 @@ const MATCH_ITALIC =
   'font-[family-name:var(--font-caslon)] italic tracking-[.04em] [font-variant-ligatures:no-common-ligatures]';
 
 /**
- * Homepage pop-up for the 2026 year-end matching-gift campaign. Side by side
+ * Site-wide pop-up for the 2026 year-end matching-gift campaign, rendered by
+ * Layout (so it doesn't show on /2026-match/, which doesn't use Layout). Side by side
  * on wide screens, stacked on narrow ones.
  *
  * The Lady Justice photo is turned into the faint plum silhouette with an SVG
