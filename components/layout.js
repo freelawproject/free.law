@@ -20,6 +20,7 @@ import {H1} from './headings';
 import Date from './date';
 import {HeartIcon} from "@heroicons/react/24/outline";
 import presentations from '../lib/presentations.json';
+import MatchBanner from './matchBanner';
 
 export function MainColumn({ children }) {
   return <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-10">{children}</div>;
@@ -128,6 +129,9 @@ export default function Layout({ children, home, allPosts }) {
           Donate Today!
         </a>
       </SmallBanner>
+
+      {/* 2026 year-end matching-gift campaign; the homepage shows a pop-up instead */}
+      {!home && <MatchBanner />}
 
       <Navbar allPosts={allPosts} />
 
