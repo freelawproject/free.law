@@ -9,7 +9,7 @@ const MS_PER_DAY = 1000 * 60 * 60 * 24;
  * Parses a 'YYYY-MM-DD' string as a date in the visitor's local time zone.
  * `endOfDay` moves the time to 23:59:59.999 so the date range is inclusive.
  */
-function parseLocalDate(isoDate, endOfDay = false) {
+export function parseLocalDate(isoDate, endOfDay = false) {
   const [year, month, day] = isoDate.split('-').map(Number);
   return endOfDay
     ? new Date(year, month - 1, day, 23, 59, 59, 999)
@@ -26,6 +26,8 @@ function parseLocalDate(isoDate, endOfDay = false) {
  * - `hideForDays` is how long the dialog stays hidden after being dismissed.
  * - `children` is a function that receives a `dismiss` callback for the content's
  *   own close button. Only that dismissal is remembered for `hideForDays`.
+ *   Closing it any other way (Esc, clicking outside) hides it for the rest of
+ *   the visit (the browser tab's session).
  * - `extraClasses` styles the dialog panel and `padding` overrides its default padding.
  */
 export function CampaignDialog({
@@ -49,11 +51,28 @@ export function CampaignDialog({
       // Storage can be unavailable (e.g. blocked cookies); show the dialog anyway.
     }
     if (dismissedAt && (now - parseInt(dismissedAt, 10)) / MS_PER_DAY < hideForDays) return;
+    let closedThisVisit = null;
+    try {
+      closedThisVisit = sessionStorage.getItem(storageKey);
+    } catch (e) {
+      // Same as above.
+    }
+    if (closedThisVisit) return;
     setIsOpen(true);
   }, [start, end, storageKey, hideForDays]);
 
-  // Only an explicit close (e.g. the × button) is remembered. Esc and backdrop
-  // clicks just close it for now: those are easy to do by mistake.
+  // Esc and backdrop clicks are easy to do by mistake, so they only hide the
+  // dialog for the rest of this visit instead of for `hideForDays`.
+  const closeForVisit = () => {
+    setIsOpen(false);
+    try {
+      sessionStorage.setItem(storageKey, '1');
+    } catch (e) {
+      // Nothing to do: the dialog will show again on the next page.
+    }
+  };
+
+  // An explicit close (e.g. the × button) hides it for `hideForDays`.
   const dismiss = () => {
     setIsOpen(false);
     try {
@@ -64,11 +83,14 @@ export function CampaignDialog({
   };
 
   return (
-    <Dialog extraClasses={extraClasses} padding={padding} isOpen={isOpen} setIsOpen={setIsOpen}>
+    <Dialog extraClasses={extraClasses} padding={padding} isOpen={isOpen} setIsOpen={closeForVisit}>
       {children(dismiss)}
     </Dialog>
   );
 }
+
+// Dates of the 2026 year-end matching-gift campaign (pop-up and site banner).
+export const MATCH_CAMPAIGN = { start: '2026-11-26', end: '2026-12-31' };
 
 const MATCH_EYEBROW = 'font-[family-name:var(--font-plex-mono)] font-medium uppercase tracking-[.08em]';
 const MATCH_RALEWAY = 'font-[family-name:var(--font-raleway)]';
@@ -76,7 +98,8 @@ const MATCH_ITALIC =
   'font-[family-name:var(--font-caslon)] italic tracking-[.04em] [font-variant-ligatures:no-common-ligatures]';
 
 /**
- * Homepage pop-up for the 2026 year-end matching-gift campaign. Side by side
+ * Homepage pop-up for the 2026 year-end matching-gift campaign. Other pages
+ * show MatchBanner instead. Side by side
  * on wide screens, stacked on narrow ones.
  *
  * The Lady Justice photo is turned into the faint plum silhouette with an SVG
@@ -86,9 +109,10 @@ const MATCH_ITALIC =
 export function MatchDialog() {
   return (
     <CampaignDialog
-      start="2026-11-26"
-      end="2026-12-31"
+      start={MATCH_CAMPAIGN.start}
+      end={MATCH_CAMPAIGN.end}
       storageKey="match2026DialogDismissalDate"
+      hideForDays={2}
       padding="p-0"
       extraClasses={`${campaignFontVariables} relative flex flex-col lg:flex-row w-[360px] lg:w-[860px] lg:min-h-[480px] max-w-full max-h-[calc(100dvh-2rem)] overflow-y-auto rounded-xl shadow-[0_24px_60px_rgba(0,0,0,.35)] antialiased`}
     >
