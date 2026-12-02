@@ -9,6 +9,7 @@ import Layout, {
 } from '../components/layout';
 import { getSortedPostsData } from '../lib/posts';
 import Button, { PurpleButton, WhiteButton } from '../components/button';
+import { MatchDialog } from '../components/dialog';
 import { H2, H3, HeroHeading, HeroHeadingMono } from '../components/headings';
 import { GridListItem } from '../components/widgets';
 import HeroImage from '../components/heroImage';
@@ -37,6 +38,8 @@ export default function Home({ allPostsData }) {
         })}
       </Head>
       <main>
+        <MatchDialog />
+
         <HeroImage />
 
         <MainFullBleedColumn aria-labelledby="impact-heading" bgClasses="bg-gray-100">
