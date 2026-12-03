@@ -105,7 +105,12 @@ export default function JusticeInitiatives({ allPostsData }) {
                   defenders, then shape the technology around how their offices actually work. We
                   are gathering requirements and raising funds now.
                 </p>
-                <p className="font-semibold text-gray-600">More to come</p>
+                <a
+                  href="https://docs.google.com/forms/d/e/1FAIpQLSfnfOm1BTEwkDr8x4lUlAe5ysKd8CjE8ID7P86FbF0dvRJPVg/viewform"
+                  className="self-start font-semibold text-green-700 underline underline-offset-4 hover:text-green-800"
+                >
+                  Sign up to learn more
+                </a>
               </Card>
             </div>
 

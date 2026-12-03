@@ -298,7 +298,12 @@ export default function Home({ allPostsData }) {
                   courts.
                 </p>
               </GridListItem>
-              <GridListItem border={true} heading="Defender Portal">
+              <GridListItem
+                border={true}
+                heading="Defender Portal"
+                href="https://docs.google.com/forms/d/e/1FAIpQLSfnfOm1BTEwkDr8x4lUlAe5ysKd8CjE8ID7P86FbF0dvRJPVg/viewform"
+                btnText="Sign up to learn more"
+              >
                 <p>
                   A platform built specifically for public defenders, shaped around how their
                   offices actually work. We are gathering requirements and raising funds now.
