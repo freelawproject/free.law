@@ -89,7 +89,7 @@ export default function JusticeInitiatives({ allPostsData }) {
                 </p>
                 <Link
                   href="/justice-initiatives/litigant-portal/"
-                  className="font-semibold text-green-700 underline underline-offset-4 hover:text-green-800"
+                  className="font-medium text-green-700 underline underline-offset-4 hover:text-green-800"
                 >
                   About Litigant Portal
                 </Link>
@@ -107,7 +107,7 @@ export default function JusticeInitiatives({ allPostsData }) {
                 </p>
                 <a
                   href="https://docs.google.com/forms/d/e/1FAIpQLSfnfOm1BTEwkDr8x4lUlAe5ysKd8CjE8ID7P86FbF0dvRJPVg/viewform"
-                  className="self-start font-semibold text-green-700 underline underline-offset-4 hover:text-green-800"
+                  className="self-start font-medium text-green-700 underline underline-offset-4 hover:text-green-800"
                 >
                   Sign up to learn more
                 </a>
@@ -118,7 +118,7 @@ export default function JusticeInitiatives({ allPostsData }) {
               <h3 className="text-2xl font-semibold text-gray-900">Beyond the portals</h3>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-12 border-t border-gray-200 pt-6">
                 <div className="flex flex-col gap-3">
-                  <h4 className="text-xl font-semibold text-gray-900">
+                  <h4 className="text-xl font-medium text-gray-900">
                     Free memberships for legal services organizations (LSOs)
                   </h4>
                   <p className="leading-relaxed text-gray-700">
@@ -129,14 +129,14 @@ export default function JusticeInitiatives({ allPostsData }) {
                   </p>
                   <Link
                     href="/membership/"
-                    className="self-start font-semibold text-green-700 underline underline-offset-4 hover:text-green-800"
+                    className="self-start font-medium text-green-700 underline underline-offset-4 hover:text-green-800"
                   >
                     Apply for LSO membership
                   </Link>
                 </div>
 
                 <div id="advocacy" className="flex flex-col gap-3">
-                  <h4 className="text-xl font-semibold text-gray-900">Policy and advocacy</h4>
+                  <h4 className="text-xl font-medium text-gray-900">Policy and advocacy</h4>
                   <p className="leading-relaxed text-gray-700">
                     We work to make the legal system better by changing it from within. Among our
                     initiatives are legislation to make PACER free, early research into a FOIA-like

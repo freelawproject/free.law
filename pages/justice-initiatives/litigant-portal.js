@@ -93,7 +93,7 @@ export default function LitigantPortal({ allPostsData }) {
           }
           eyebrow={
             <div className="flex flex-wrap items-center gap-3">
-              <p className="text-sm font-bold tracking-widest uppercase">Litigant Portal</p>
+              <p className="text-sm font-medium tracking-widest uppercase">Litigant Portal</p>
               <StatusBadge variant="onDark">Now Piloting</StatusBadge>
               <StatusBadge variant="onDark">2025 AWS Imagine Grant winner</StatusBadge>
             </div>
@@ -115,7 +115,7 @@ export default function LitigantPortal({ allPostsData }) {
         <MainColumn>
           <section aria-label="Project status" className="pt-10">
             <div className="bg-gray-100 border-2 border-gray-200 rounded-2xl px-6 py-6 md:px-8 flex flex-wrap items-baseline gap-x-4 gap-y-2">
-              <p className="text-sm font-bold tracking-widest uppercase text-gray-600">
+              <p className="text-sm font-medium tracking-widest uppercase text-gray-600">
                 Where things stand
               </p>
               <p className="text-lg text-gray-800">
@@ -180,7 +180,7 @@ export default function LitigantPortal({ allPostsData }) {
             <ol className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {stages.map((stage, i) => (
                 <Card as="li" key={stage.name}>
-                  <p className="text-sm font-bold tracking-widest uppercase text-green-700">
+                  <p className="text-sm font-medium tracking-widest uppercase text-green-700">
                     Stage {i + 1}
                   </p>
                   <h3 className="text-2xl font-semibold text-gray-900">{stage.name}</h3>
@@ -189,7 +189,7 @@ export default function LitigantPortal({ allPostsData }) {
               ))}
             </ol>
             <div className="bg-gray-100 border-2 border-gray-200 rounded-2xl px-6 py-6 md:px-8 flex flex-col gap-2">
-              <p className="text-sm font-bold tracking-widest uppercase text-green-700">
+              <p className="text-sm font-medium tracking-widest uppercase text-green-700">
                 AI optional
               </p>
               <h3 className="text-xl font-semibold text-gray-900">
@@ -202,7 +202,7 @@ export default function LitigantPortal({ allPostsData }) {
               </p>
             </div>
             <div className="flex flex-col gap-2 text-gray-700">
-              <p className="font-semibold text-gray-900">
+              <p className="font-medium text-gray-900">
                 First case types: eviction (landlord and tenant assistance), civil traffic, and
                 adult name change.
               </p>
@@ -283,7 +283,7 @@ export default function LitigantPortal({ allPostsData }) {
             </div>
             <a
               href="https://wiki.free.law/c/litigant-portal/guiding-principles"
-              className={`self-start font-semibold ${linkClasses}`}
+              className={`self-start font-medium ${linkClasses}`}
             >
               Read our full guiding principles
             </a>
@@ -305,10 +305,10 @@ export default function LitigantPortal({ allPostsData }) {
                     key={pilot.state}
                     className="bg-gray-50 border-2 border-gray-200 border-t-4 border-t-green-600 rounded-2xl p-6 flex flex-col gap-2"
                   >
-                    <p className="text-sm font-bold tracking-widest uppercase text-green-700">
+                    <p className="text-sm font-medium tracking-widest uppercase text-green-700">
                       {pilot.state}
                     </p>
-                    <p className="text-lg font-semibold text-gray-900">{pilot.court}</p>
+                    <p className="text-lg font-medium text-gray-900">{pilot.court}</p>
                     {pilot.detail ? <p className="text-gray-600">{pilot.detail}</p> : ''}
                   </li>
                 ))}
@@ -329,7 +329,7 @@ export default function LitigantPortal({ allPostsData }) {
                   key={step.when}
                   className={`flex flex-col gap-2 pt-5 border-t-4 ${step.border}`}
                 >
-                  <p className="text-xl font-semibold text-gray-900">{step.when}</p>
+                  <p className="text-xl font-medium text-gray-900">{step.when}</p>
                   <p className="leading-relaxed text-gray-700">{step.text}</p>
                 </li>
               ))}

@@ -13,7 +13,7 @@ export function StatusBadge({ variant, children }) {
   return (
     <span
       className={classNames(
-        'inline-flex self-start items-center gap-2 rounded-full px-3 py-1 text-sm font-semibold',
+        'inline-flex self-start items-center gap-2 rounded-full px-3 py-1 text-sm font-medium',
         style.classes
       )}
     >
@@ -79,7 +79,7 @@ export function SectionIntro({ id, title, children }) {
 export function Principle({ title, children, borderClass = 'border-t-2 border-green-600' }) {
   return (
     <div className={classNames('flex flex-col gap-2 pt-5', borderClass)}>
-      <h3 className="text-xl font-semibold text-gray-900">{title}</h3>
+      <h3 className="text-xl font-medium text-gray-900">{title}</h3>
       <p className="leading-relaxed text-gray-700">{children}</p>
     </div>
   );
@@ -101,7 +101,7 @@ export function Card({ as: Tag = 'div', className, children, ...props }) {
 
 export function GreenButton({ href, children, outline, onDark }) {
   const classes = classNames(
-    'inline-block text-center rounded-lg px-5 py-3 text-base font-semibold no-underline border-2',
+    'inline-block text-center rounded-lg px-5 py-3 text-base font-medium no-underline border-2',
     onDark
       ? outline
         ? 'border-white text-white hover:bg-white/10'
