@@ -113,12 +113,9 @@ export default function JusticeInitiatives({ allPostsData }) {
               <h3 className="text-2xl font-semibold text-gray-900">Beyond the portals</h3>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-12 border-t border-gray-200 pt-6">
                 <div className="flex flex-col gap-3">
-                  <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-                    <h4 className="text-xl font-semibold text-gray-900">
-                      Free memberships for legal services organizations (LSOs)
-                    </h4>
-                    <StatusBadge variant="available">Available now</StatusBadge>
-                  </div>
+                  <h4 className="text-xl font-semibold text-gray-900">
+                    Free memberships for legal services organizations (LSOs)
+                  </h4>
                   <p className="leading-relaxed text-gray-700">
                     U.S.-based nonprofit legal services organizations can apply for a no-cost Free
                     Law Project group membership. Their staff get CourtListener member features to

@@ -4,7 +4,6 @@ import Link from 'next/link';
 const BADGE_STYLES = {
   piloting: { classes: 'bg-indigo-50 text-indigo-800', dot: 'bg-indigo-500' },
   award: { classes: 'bg-yellow-100 text-yellow-900', dot: 'bg-yellow-500' },
-  available: { classes: 'bg-green-100 text-green-800', dot: 'bg-green-600' },
   early: { classes: 'bg-gray-100 text-gray-700', dot: 'bg-gray-500' },
   onDark: { classes: 'bg-white/15 text-white', dot: 'bg-white' },
 };
