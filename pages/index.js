@@ -284,7 +284,7 @@ export default function Home({ allPostsData }) {
                 className="object-contain"
               />
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-3 w-full gap-6 sm:gap-8 pt-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 w-full gap-6 sm:gap-8 pt-6">
               <GridListItem
                 border={true}
                 heading="Litigant Portal"
@@ -302,13 +302,6 @@ export default function Home({ allPostsData }) {
                 <p>
                   A platform built specifically for public defenders, shaped around how their
                   offices actually work. We are gathering requirements and raising funds now.
-                </p>
-              </GridListItem>
-              <GridListItem border={true} heading="Advocacy">
-                <p>
-                  We work with law school clinics to research and advocate for policies that keep
-                  court records open and affordable, through public comments, testimony, and
-                  published research.
                 </p>
               </GridListItem>
             </div>
