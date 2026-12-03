@@ -206,9 +206,6 @@ export default function JusticeInitiatives({ allPostsData }) {
                 <GreenButton href="/contact/?issue_type=justice_initiatives">
                   Contact us
                 </GreenButton>
-                <GreenButton href="/membership/" outline>
-                  Apply for LSO membership
-                </GreenButton>
               </div>
             </Card>
           </section>
