@@ -33,13 +33,13 @@ export default function JusticeInitiatives({ allPostsData }) {
       </Head>
       <main className="bg-gray-50">
         <JIHero
-          eyebrow={
+          logo={
             <img
               src="/images/logos/justice-initiatives/justice-initiatives-white.svg"
               alt="Justice Initiatives by Free.law"
               width="769"
               height="300"
-              className="w-64 md:w-80 h-auto"
+              className="w-56 md:w-64 lg:w-80 xl:w-96 h-auto"
             />
           }
           title="Built on open legal data. Built for people who need it most."
