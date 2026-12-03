@@ -136,9 +136,10 @@ export default function JusticeInitiatives({ allPostsData }) {
                 <div id="advocacy" className="flex flex-col gap-3">
                   <h4 className="text-xl font-semibold text-gray-900">Policy and advocacy</h4>
                   <p className="leading-relaxed text-gray-700">
-                    We work with law school clinics to research and advocate for policies that keep
-                    court records open and affordable, through public comments, testimony, and
-                    published research.
+                    We work to make the legal system better by changing it from within. Among our
+                    initiatives are legislation to make PACER free, early research into a FOIA-like
+                    law for the federal judicial branch, court-by-court efforts to open legal data,
+                    and pushes to support public access to court&nbsp;records.
                   </p>
                 </div>
               </div>
