@@ -347,9 +347,11 @@ export default function LitigantPortal({ allPostsData }) {
                   in this one, we’d like to hear from you.
                 </p>
               </div>
-              <GreenButton href="/contact/?issue_type=justice_initiatives" onDark>
-                Contact us
-              </GreenButton>
+              <div className="shrink-0">
+                <GreenButton href="/contact/?issue_type=justice_initiatives" onDark>
+                  Contact us
+                </GreenButton>
+              </div>
             </div>
           </section>
         </MainColumn>
