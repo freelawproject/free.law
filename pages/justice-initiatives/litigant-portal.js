@@ -69,7 +69,7 @@ const roadmap = [
 
 export default function LitigantPortal({ allPostsData }) {
   return (
-    <Layout allPosts={allPostsData} home={false}>
+    <Layout allPosts={allPostsData} home={false} flushFooter>
       <Head>
         {generateNextSeo({
           title: 'Litigant Portal | Justice Initiatives',

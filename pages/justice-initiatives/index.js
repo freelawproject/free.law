@@ -19,7 +19,7 @@ export async function getStaticProps() {
 
 export default function JusticeInitiatives({ allPostsData }) {
   return (
-    <Layout allPosts={allPostsData} home={false}>
+    <Layout allPosts={allPostsData} home={false} flushFooter>
       <Head>
         {generateNextSeo({
           title: 'Justice Initiatives',
