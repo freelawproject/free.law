@@ -3,6 +3,7 @@ import { generateNextSeo } from 'next-seo/pages';
 import { getSortedPostsData } from '../lib/posts';
 import { Colophon, Footer, JudgeRibbon } from '../components/footers';
 import NeonFormEmbed from '../components/neonFormEmbed';
+import { MATCH_FORM_SCRIPT, MATCH_FORM_URL } from '../components/matchCampaign';
 import { campaignFontVariables } from '../lib/campaignFonts';
 
 const PAGE_URL = 'https://free.law/2026-match/';
@@ -13,9 +14,6 @@ const SHARE_DESCRIPTION =
 const SHARE_IMAGE_ALT =
   'Support Free Law Project. For CourtListener, RECAP, and an open, equitable justice system. ' +
   'Gifts matched up to $50,000 through December 31.';
-
-const NEON_FORM_SCRIPT = 'https://donate.free.law/forms/share/Rk9STS1FTUJFRFNIQVJJTkctQ09ERTcw';
-const NEON_FORM_URL = 'https://donate.free.law/forms/2026-match';
 
 // Shared class lists
 const DISPLAY = 'font-display';
@@ -97,7 +95,7 @@ export default function MatchCampaign({ allPostsData }) {
                 Matched up to $50,000 through December 31
               </div>
               <NeonFormEmbed
-                src={NEON_FORM_SCRIPT}
+                src={MATCH_FORM_SCRIPT}
                 fallback={
                   <div className="bg-[#f4f3f5] rounded-2xl p-7 grid gap-4 justify-items-center text-center">
                     <p className="m-0 italic">
@@ -105,7 +103,7 @@ export default function MatchCampaign({ allPostsData }) {
                       $50,000.
                     </p>
                     <a
-                      href={NEON_FORM_URL}
+                      href={MATCH_FORM_URL}
                       className={`${BUTTON} bg-[#121014] text-white hover:bg-[#66306a]`}
                     >
                       Double my gift
