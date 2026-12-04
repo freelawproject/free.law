@@ -108,7 +108,7 @@ export function SmallBanner({ title, text, children, hidden }) {
   );
 }
 
-export default function Layout({ children, home, allPosts, flushFooter }) {
+export default function Layout({ children, home, allPosts }) {
   return (
     <div className="text-gray-800 font-display">
       {/* Giving Tuesday Banner */}
@@ -133,7 +133,7 @@ export default function Layout({ children, home, allPosts, flushFooter }) {
 
       {children}
 
-      <Footer recentPost={allPosts[0]} flush={flushFooter} />
+      <Footer recentPost={allPosts[0]} />
       <Colophon />
       <JudgeRibbon />
 
