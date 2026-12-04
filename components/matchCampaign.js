@@ -30,6 +30,11 @@ export function DuringMatch({ children }) {
   return useMatchCampaignOver() ? null : <>{children}</>;
 }
 
+/** Shows its children only once the matching-gift campaign is over. */
+export function AfterMatch({ children }) {
+  return useMatchCampaignOver() ? <>{children}</> : null;
+}
+
 /**
  * A large "Donate Now" button that goes to the matching-gift form while the
  * campaign runs and to `afterHref` once it's over.
