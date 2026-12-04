@@ -37,7 +37,10 @@ export function RecapDonationBlurb() {
         />
         <figcaption className="mt-4 text-sm text-gray-600">
           <b className="block text-base text-gray-900">Michael Lissner</b>
-          Executive Director, Free Law Project
+          <span className="after:content-[','] md:block md:after:content-none">
+            Executive Director
+          </span>{' '}
+          Free Law Project
         </figcaption>
       </figure>
 
