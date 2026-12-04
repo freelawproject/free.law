@@ -8,9 +8,9 @@ import { MATCH_CAMPAIGN, parseLocalDate } from './dialog';
  * Personal donation appeal from our director, shown on /recap/ right below the
  * install buttons during the 2026 year-end matching-gift campaign.
  *
- * Phones get a centered, stacked layout; from `md` up (where the single
- * "Install RECAP" button becomes four "Add to…" buttons) the photo moves to
- * the left of the message.
+ * The photo sits on top on phones and to the left of the message from `md` up,
+ * where the single "Install RECAP" button becomes four "Add to…" buttons.
+ * The border matches the cards on the homepage.
  *
  * Like the site-wide banner, it's part of the static page and removes itself
  * in the browser once the campaign is over.
@@ -23,44 +23,41 @@ export function RecapDonationBlurb() {
   if (campaignOver) return null;
 
   return (
-    <section
-      aria-label="A note from our executive director"
-      className="not-prose my-10 flex flex-col items-center gap-6 text-center md:flex-row md:items-start md:gap-8 md:text-left"
+    <aside
+      aria-labelledby="recap-donation-heading"
+      className="not-prose my-10 flex flex-col gap-5 rounded-md border border-gray-400 p-5 md:flex-row md:gap-12 md:p-8"
     >
-      <figure className="flex shrink-0 flex-col items-center md:w-36">
+      <figure className="text-center md:w-36 md:shrink-0">
         <Image
           src="/images/team/mike-150x150.jpeg"
-          alt="Michael Lissner"
+          alt=""
           width={150}
           height={150}
-          className="h-24 w-24 rounded-full md:h-28 md:w-28"
+          className="mx-auto h-28 w-28 rounded-full md:h-20 md:w-20"
         />
-        <figcaption className="mt-1.5 md:mt-2 text-sm leading-snug text-gray-600 md:text-center">
-          <span className="font-semibold text-gray-900">Michael Lissner</span>
-          <span className="md:hidden">, </span>
-          <br className="hidden md:inline" />
-          Executive Director
-          <span className="md:hidden">, </span>
-          <br className="hidden md:inline" />
-          Free Law Project
+        <figcaption className="mt-4 text-sm text-gray-600">
+          <b className="block text-base text-gray-900">Michael Lissner</b>
+          Executive Director, Free Law Project
         </figcaption>
       </figure>
 
-      <div className="text-lg leading-relaxed text-gray-900 md:text-xl">
-        <p className="mb-3 text-xl font-bold md:text-2xl">Please read: We really need your help.</p>
-        <p className="mb-6">
+      <div className="text-lg leading-relaxed text-gray-800">
+        <h2 id="recap-donation-heading" className="text-2xl font-bold text-black md:text-lg">
+          Please read: We really need your help.
+        </h2>
+        <p>
           Please contribute to our December fundraiser so Free Law Project can build and maintain
           RECAP, CourtListener, and our other tools for a more accessible legal system.
         </p>
         <PurpleButton
           size="lg"
           href="/2026-match/"
-          extraClasses="inline-flex items-center justify-center min-w-[182px] md:min-w-0 md:px-4 md:py-2"
+          extraClasses="mx-auto mt-6 flex w-fit min-w-[182px] items-center justify-center md:mx-0 md:min-w-0 md:px-4 md:py-2"
         >
           <HeartIcon className="h-5 w-5 shrink-0" aria-hidden="true" />
           &nbsp;Donate Now
         </PurpleButton>
       </div>
-    </section>
+    </aside>
   );
 }
