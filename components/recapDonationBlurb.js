@@ -55,10 +55,10 @@ export function RecapDonationBlurb() {
         <PurpleButton
           size="lg"
           href="/2026-match/"
-          extraClasses="mx-auto mt-6 flex w-fit min-w-[182px] items-center justify-center md:mx-0 md:min-w-0 md:px-4 md:py-2"
+          extraClasses="mx-auto mt-6 flex w-fit gap-2 min-w-[182px] items-center justify-center md:mx-0 md:min-w-0 md:px-4 md:py-2"
         >
-          <HeartIcon className="h-5 w-5 shrink-0" aria-hidden="true" />
-          &nbsp;Donate Now
+          <HeartIcon className="relative -top-0.5 h-5 w-5 shrink-0" aria-hidden="true" />
+          Donate Now
         </PurpleButton>
       </div>
     </aside>
