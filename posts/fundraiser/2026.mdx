@@ -1,0 +1,190 @@
+---
+title: Our 2026 Director's Letter
+type: page
+date: "2026-12-21"
+author: "Michael Lissner, Executive Director"
+excerpt: "In 2026, sixteen years of playing the long game started paying off: case law, AI you can check, our first court partners, and more traffic than ever. For the first time, your gift will be matched."
+---
+
+{/* DRAFT. Comments marked TODO need a decision or a fact check before publishing. Date above is a placeholder. */}
+
+<p className="lead">Free Law Project is the leading non-profit using advocacy, technology, and data to improve the legal system. This year, we finished projects we started more than a decade ago and launched new ones that put the law in more hands than ever. Today we are asking for your support, and for the first time ever, every gift you make before December 31 will be matched, up to $50,000.</p>
+
+Read on to learn about our year, or click below to double your gift. Thank you.
+
+{/* TODO: last year's button pointed at the donate form. This points at the match page, which embeds the match form. */}
+<p className="centered-row">
+  <RedButton href="/2026-match/" size="lg" extraClasses="inline-flex"><HeartIcon className="flex-shrink-0 h-5 w-5" aria-hidden="true"/>&nbsp;Double My Gift</RedButton>
+</p>
+
+
+## 2026: The Long Game Pays Off
+
+Every year when I sit down to write this letter, I say some version of, "Surely, next year won't beat this!" And every year, it does. 2026 was no exception.
+
+Here's a story to explain why this year was special. When I started CourtListener in 2009, my goal was to collect all of America's case law and give it away for free. Around 2010, we asked a foundation to fund that work, and they turned us down. Collecting all the case law, they said, was too ambitious. Challenge accepted.
+
+Sixteen years later, we are just about done. Our mantra around here is to play the long game, and this year so many of our long bets paid off at once that I had trouble fitting them all into one letter.
+
+<RightInfoBox border={true}>
+  <h3 className="text-center mt-4 mb-0">The 2026 FLP Index</h3>
+  {/* TODO: these are October projections from the donor briefing. Replace with year-end actuals (Plausible, AWS, API logs) and drop "on pace for" where real. */}
+  {/* Donor briefing notes: 800M last year, 1.8B expected */}
+  <p className="not-prose"><strong>1,800,000,000</strong> Downloads served (on pace)</p>
+  {/* Donor briefing notes: 100M last year, 924M expected */}
+  <p className="not-prose"><strong>900,000,000+</strong> API requests (on pace)</p>
+  {/* Donor briefing notes: ~25M last year, 70M so far in Oct */}
+  <p className="not-prose"><strong>70,000,000+</strong> Visitors</p>
+  {/* Mike on Bluesky, Aug 27: 1.4B storage + 3B www in the trailing year */}
+  <p className="not-prose"><strong>4,000,000,000+</strong> Web requests</p>
+  {/* Donor briefing notes: 419M at the time, half a billion expected */}
+  <p className="not-prose"><strong>500,000,000</strong> Searches (on pace)</p>
+  {/* Donor briefing notes: ~6M expected, nearly 5M at the time */}
+  <p className="not-prose"><strong>6,000,000</strong> Email alerts (on pace)</p>
+  {/* Donor briefing notes: about 60k so far */}
+  <p className="not-prose"><strong>60,000+</strong> New users</p>
+  {/* @free.law, Sep 22 */}
+  <p className="not-prose"><strong>2,000,000+</strong> Pages of case law scanned</p>
+</RightInfoBox>
+
+Last year, I wrote that we were targeting a billion downloads in 2026. We're on pace for nearly twice that. Our API, which other organizations use to build their own legal tools, will serve about nine times more requests than last year. This growth isn't an accident. It's what happens when you spend sixteen years building the foundation, and then the rest of the world realizes it needs one.
+
+
+### Finishing the Case Law
+
+The only way to have a complete record of American case law is to take the books off the shelves and scan them. So that's what we did. [We spent this year scanning][scan] thousands of volumes, page by page, and we passed our two-millionth page in September.
+
+Scanning is the easy part. To turn those pages into a trustworthy database, we built an AI pipeline that analyzes every scan, strips out copyrighted editorial material, runs three different OCR engines with human review to get the text right, extracts the metadata, and imports it all into CourtListener.
+
+{/* TODO: is the case law launch (the Nov 16 "something big") public before this letter goes out? If yes, make this the headline and link it. If no, keep the cliffhanger below. */}
+We'll have big news to share about this very soon. For now, I'll just say that when we're done, Americans of all stripes will finally be able to read the laws they live by, for free. It's a watershed moment for our democracy, and I couldn't be prouder of the team that made it happen.
+
+[scan]: /2026/04/16/scanning-americas-case-law/
+
+
+### AI You Can Check
+
+People are turning to AI for legal help, especially people who can't afford a lawyer. Lawyers are expensive for nearly everyone, and I don't think it's silly to try something that might help. The problem is that AI makes things up. Our answer is simple: start with open data.
+
+1. **Semantic Search**
+
+    In May, [semantic search came to CourtListener][sem]. Now you can describe your legal problem in plain words, and get back the cases that matter. Search for "tenant evicted for having a dog," and you'll find cases about landlords and pet policies. For people with no legal training, that's a breakthrough.
+
+1. **CourtListener Inside AI Assistants**
+
+    We launched a connector that lets AI assistants search CourtListener directly, so their answers are grounded in real cases and real filings, with links back to the source. It now works in [Claude][claude], [Google's Gemini Enterprise for Legal][gemini], and [ChatGPT][chatgpt]. Ask a legal question in Spanish, or nearly any other language, and you'll get an answer built on actual law. We [made it free for legal aid organizations][lso], because the lawyers serving people with nowhere else to go deserve the same tools as the biggest firms.
+
+1. **Guardrails**
+
+    AI in the legal system deserves scrutiny, and we welcome it. This year we [published our AI policies][policy], built on one principle: a person must stand behind every work product. And we published a guide to [checking AI's legal work against real court records][check].
+
+[sem]: /2026/05/04/semantic-search-on-courtlistener/
+[claude]: /2026/05/12/courtlistener-is-now-available-inside-claude/
+[gemini]: /2026/08/25/courtlistener-gemini-enterprise-for-legal/
+[chatgpt]: /2026/09/17/grounded-legal-research-in-chatgpt/
+[lso]: /2026/06/23/lso-group-memberships/
+[policy]: /2026/08/10/announcing-our-ai-policies/
+[check]: /2026/11/17/check-ai-legal-work/
+
+<p className="centered-row">
+  <RedButton href="/2026-match/" size="lg" extraClasses="inline-flex"><HeartIcon className="flex-shrink-0 h-5 w-5" aria-hidden="true"/>&nbsp;Double My Gift</RedButton>
+</p>
+
+
+### Justice Initiatives' First Year
+
+Last December, we [created a new division][ji] to put our data and tools to work directly for people in court. Led by Jessica Frank, it had a remarkable first year.
+
+The division's main project is the Litigant Portal, a guide through civil court for people who show up without a lawyer. In under a year, we went from grant to [four founding courts][rfp] in four states:
+
+ - The North Dakota Supreme Court, starting with adult name changes
+ - The Arizona Supreme Court, starting with civil traffic, which affects about a million people each year
+ - Franklin County Municipal Court in Ohio, starting with evictions
+ - Portsmouth General District Court in Virginia, helping tenants respond to evictions
+
+Jessica spent [a summer of site visits][visits] in courthouses, watching how people actually navigate the system and redesigning the portal with judges, clerks, and self-help staff. As she put it, a decision tree can tell you what the rules require, but it can't tell you what it looks like when someone arrives at the courthouse with the wrong form, a phone at 10 percent battery, and a hearing in twenty minutes.
+
+{/* TODO: is any pilot live with real litigants? The March RFP targeted September. If yes, say so here. */}
+We built the portal so that every improvement we make for one court reaches all of them. That's how this grows beyond four.
+
+We also began working with a federal public defender office. As we do with courts, we started by listening, and we look forward to sharing more as the work develops.
+
+[ji]: /2025/12/01/justice-initiatives-division/
+[rfp]: /2026/03/31/litigant-portal-court-cohort-rfp/
+[visits]: /2026/10/05/a-summer-of-site-visits/
+
+
+### RECAP Grows
+
+For seventeen years, RECAP has been liberating federal court records from PACER. This year, it went beyond PACER for the first time. In November, we launched [a free, searchable collection of Supreme Court filings][scotus], with over a million docket entries going back to 2000, and alerts within minutes of new filings. Next up, state courts. We've already downloaded every Texas document, all 3.7 million of them, and the first states will go online in 2027.
+
+{/* TODO: OK to tell the redaction story in a donor letter? It's already public on Bluesky. Remove this paragraph if not. */}
+We also started watching for something nobody else was looking for: bad redactions. This year we built a detector into CourtListener that flags filings where sensitive information was "redacted" in a way anyone can undo. It catches about one a day. When it does, we fix it, and sometimes that means calling the filer at dinnertime. It's not glamorous, but it protects real people, and our [X-Ray tool][xray] can help courts and lawyers catch these before they're filed.
+
+[scotus]: /2026/11/17/recap-supreme-court-collection/
+[xray]: /projects/x-ray/
+
+
+### Advocacy and Impact
+
+ - **PACER** — The judiciary is [raising PACER fees by 20%][pacer] next year, even though PACER brought in $154.1 million in 2025. Court records should be free. We joined a coalition backing the bipartisan Open Courts Act to replace PACER, and RECAP keeps freeing documents in the meantime. {/* TODO: add the Mar 10 PACER modernization win (credited to Fix the Court) here if that's the milestone you meant. */}
+
+ - **Judicial Ethics** — When four Supreme Court justices with book deals [had to recuse from a copyright case][recuse], our financial disclosure database was there to show why. It has powered reporting by the Wall Street Journal and ProPublica's Pulitzer-winning series.
+
+ - **Powering Journalism** — Reporters rely on our alerts and archives every day. As Law Dork's Chris Geidner [put it this year][geidner], "Free Law Project is an important tool not just for lawyers and journalists — but for everyone."
+
+ - **Even Art** — Our citation data now powers a [17-foot-tall flip-dot sculpture][art] at UC Law San Francisco. When legal information is open, sometimes it inspires art.
+
+[pacer]: /2026/10/21/pacer-fee-increase-2027-federal-court-records-should-be-free/
+[recuse]: /2026/11/04/supreme-court-cant-hear-copyright-case-book-deal-recusals/
+[geidner]: /2026/11/30/why-chris-geidner-supports-free-law-project/
+[art]: /2026/02/20/waves-of-justice-uc-law-sf/
+
+
+### A Stronger Organization
+
+Behind all of this is a team that grew to about 30 people this year, across software development, AI, scanning, data engineering, and more. {/* TODO: confirm team size (deck says about 30; a blog photo shows 19). */} We've worked hard to build a diverse team in a field that isn't, and I'm proud of who we've become. Next year will be quieter on the hiring front. We hope!
+
+We also [opened our full API to every member][api], completed our annual financial audit with flying colors, and saw our Jenifer Whiston [named a WIPL finalist][wipl] for her work on our Justice Partner Circle.
+
+[api]: /2026/05/07/api-included-in-memberships/
+[wipl]: /2026/04/29/on-being-named-a-wipl-finalist/
+
+
+## Looking Forward to 2027
+
+Last year I made eight promises in this letter. We kept most of them, and we got our first Supreme Court records and our start on state courts. Two carry into next year, and they're at the top of this list:
+
+- **A Citator** — We'll use AI to flag decisions that have been overruled, so nobody relies on bad law. More than 80 volunteer legal experts have already helped build the benchmark.
+
+- **A New CourtListener** — A faster, more modern, more accessible website.
+
+- **Laws and Regulations** — We'll add statutes and regulations, so the law and the cases that interpret it live side by side.
+
+- **State Courts** — Texas and Florida are first, then California, New York, and Pennsylvania.
+
+- **The Litigant Portal** — Pilots with our founding courts, then more courts and more case types.
+
+- **Tools for Public Defenders** — From listening to building.
+
+- **Advocacy** — We'll keep fighting to make PACER free and courts open.
+
+
+## Our First-Ever Match
+
+Every accomplishment above was made possible by grants, partnerships, and donors like you. Your support pays for servers, staff, and the countless hours it takes to make the law free.
+
+This December, for the first time in our history, a group of our closest supporters has pledged to match every gift, dollar for dollar, up to $50,000. {/* TODO: name the match donors, or keep it general? */} Hundreds of people sign up for CourtListener every day, but only a small fraction ever donate. If you've benefited from our work, or if you share our vision of a better legal system, now is the time. Your gift will go twice as far.
+
+Free Law Project is a federally recognized 501(c)(3) non-profit. Donations are tax-deductible.
+
+<p className="centered-row">
+  <RedButton href="/2026-match/" size="lg" extraClasses="inline-flex"><HeartIcon className="flex-shrink-0 h-5 w-5" aria-hidden="true"/>&nbsp;Double My Gift</RedButton>
+</p>
+
+Y'all know who you are and the amazing things you do. Thank you for being part of our community, and for playing the long game with us.
+
+Thank you and happy holidays,
+
+Michael Lissner  
+Executive Director
