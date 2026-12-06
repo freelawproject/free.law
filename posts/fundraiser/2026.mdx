@@ -1,0 +1,155 @@
+---
+title: "Our 2026 Director's Letter"
+type: page
+date: "2026-12-08"
+author: "Michael Lissner, Executive Director"
+excerpt: "Free Law Project's executive director looks back on a year of growth, from new research tools to our Justice Initiatives Division, and asks for your support during our matching campaign."
+---
+
+
+<p className="lead">At Free Law Project, our work is to make the legal system better so more people have fair access to justice. We do this by democratizing good legal research and by building tools for those who need them, like self-represented litigants and public defenders.</p>
+
+This year, we served 2.1 billion downloads to 70 million people and around a billion API requests to our data partners. Our new Justice Initiatives Division began piloting their Litigant Portal at several courts across the country, and began building vital tools for public defenders that will go live next year.
+
+These are huge achievements, and we are proud to be an important tool for so many people and organizations. It has taken us 17 years to get this far, and we have a sense that this just the beginning. 
+
+In past letters, like clockwork, I've remarked that there's no way the *next* year could exceed the current one. Then, like clockwork, it does. Today's letter is a bit different. We have a path forward that will help more people than ever, and I want to share our plans as we head into 2027. 
+
+If you find our work and our future important, we hope you'll support by joining our first ever donor match.
+
+<p className="centered-row">
+  <RedButton href="/2026-match/" size="lg" extraClasses="inline-flex"><HeartIcon className="flex-shrink-0 h-5 w-5" aria-hidden="true"/>&nbsp;Double My Donation</RedButton>
+</p>
+
+
+## Looking Ahead
+
+In 2027, we will continue our investment in our [Justice Initiatives][ji] division. We will expand our [Litigant Portal][lp] to more courts and more legal issues, and we will launch and scale our tools for public defenders. 
+
+
+<RightInfoBox border={true}>
+  <h3 className="text-center mt-4 mb-0">Our 2026 Index</h3>
+  {/* From public dashboard; export as CSV then sum */}
+  <p className="not-prose"><strong>2.1B</strong> Downloads served</p>
+  {/* SELECT
+  AVG(COALESCE(page_count, 0))
+    * (SELECT reltuples FROM pg_class WHERE oid = 'search_recapdocument'::regclass)
+    AS est_total_pages
+FROM search_recapdocument TABLESAMPLE SYSTEM (0.1); */}
+  <p className="not-prose"><strong>275,000,000+</strong> pages of court data in RECAP <sup>1</sup></p>
+  {/* From milestone email/blog post */}
+  <p className="not-prose"><strong>100,000,000+</strong> API requests served</p>
+  {/* From AWS Cloudwatch dashboard */}
+  <p className="not-prose"><strong>6,000,000+</strong> emails sent</p>
+  {/* From Plausible */}
+  <p className="not-prose"><strong>9,000,000+</strong> monthly visitors</p>
+  {/*  (page_count × 11) / 1578000000 inches  */}
+  <p className="text-xs my-0"><sup>1</sup> If printed, this would go around the equator twice!</p>
+</RightInfoBox>
+
+For Americans that need legal research and information, we will continue building our legal research platform, CourtListener. In a few days we will share the results of our [year-long effort to scan case law][scan]. We're thrilled with this work, and in 2027 we will expand it by completing an audit of the data and fixing any gaps that audit uncovers. 
+
+Case law by itself is not enough, so on top of this we'll expand into statutes, we'll launch our AI citator to flag good and bad case law, and we'll continue expanding our coverage of state court dockets. Finally, early next year we'll launch a new version of the CourtListener website that is modern and accessible.
+
+On the AI front, we have a few plans. First, our new AI connector has been a huge success this year, and whatever your feelings about AI, I heartily encourage you to give it a try. Using this tool lawyers and lay people alike can complete high-quality legal work whether their native tongue is legalese or Lebanese. We will continue building this tool and getting into the hands of more people. Second, we will use AI to categorize case filings so that our alerts can be more granular and accurate. XXX Rachel
+
+Finally, in the coming year we will continue fighting for open courts and accessible justice, filing amicus briefs where needed, and speaking out when access is threatened.
+
+Read on to learn more about what we did *this*  year or click below to give us your support. Thank you!
+
+<p className="centered-row">
+  <RedButton href="/2026-match" size="lg" extraClasses="inline-flex"><HeartIcon className="flex-shrink-0 h-5 w-5" aria-hidden="true"/>&nbsp;Donate Now</RedButton>
+</p>
+
+
+## What We Did in 2026
+
+### Legal Research
+
+This year, we launched tools that change how people interact with legal information:
+
+1. **Case Law**
+
+    The only way to have a complete record of American case law is to take books off shelves and scan them. So that's what we did. [We spent this year scanning][scan] thousands of volumes, page by page, and we passed our two-millionth page in September.
+
+    Scanning is the easy part. To turn those pages into a trustworthy database, we built an AI pipeline to digitize every scan and import it into CourtListener.
+
+    We'll have big news to share about this next week!
+
+[scan]: /2026/04/16/scanning-americas-case-law/
+
+2. **Semantic Search**
+
+    In May, [semantic search came to CourtListener][sem]. Now you can describe your legal problem in plain words and get back the cases that matter. For example, search for "tenant evicted for having a dog," and you'll find cases about landlords and pet policies. For people with no legal training, this is a breakthrough.
+
+[sem]: /2026/05/04/semantic-search-on-courtlistener/
+
+3. **RECAP Grows**
+
+    RECAP is PACER spelled backwards, but a few weeks ago, we expanded it to include [a free, searchable collection of Supreme Court filings][scotus], with over a million docket entries going back to 2000, and alerts within minutes of new filings. We'll be adding state courts next, beginning with Texas.
+
+[scotus]: /2026/11/17/recap-supreme-court-collection/
+
+4. **Safety**
+
+    This year we built [a detector][xray] into CourtListener that flags filings with badly made redactions. It flags about one each day. For now, we do not have the resources to respond to these individually, but given the harm of these errors, we hope to begin contacting filers and courts soon.
+
+[xray]: /projects/x-ray/
+
+
+### AI
+
+XXX Rachel anything more to add here?
+
+1. **CourtListener Inside AI Assistants**
+
+    We launched a connector that lets AI assistants search CourtListener directly, so their answers are grounded in real cases and real filings, with links back to the source. Ask a legal question in Spanish, or nearly any other language, and you'll get an answer built on actual law. To make this accessible to those that need it, We [made it free for legal aid organizations][lso] and [those with `.edu` email addresses][edu].
+
+[lso]: /2026/06/23/lso-group-memberships/
+[edu]: https://wiki.free.law/c/courtlistener/help/memberships/individual-memberships/frequently-asked-questions-about-edu-memberships
+
+2. **Guardrails**
+
+    This year we [worked with the Sameulson clinic at UC Berkeley to publish our AI policies][policy] so that we can be a leader in careful and safe use of AI. And we published a guide to [checking AI's legal work against real court records][check].
+
+[policy]: /2026/08/10/announcing-our-ai-policies/
+[check]: /2026/11/17/check-ai-legal-work/
+
+### Justice Initiatives
+
+XXX Jessica a paragraph or two here?
+
+<p className="centered-row">
+  <PurpleButton href="/justice-initiatives/">Learn about the Justice Initiatives Division</PurpleButton>
+</p>
+
+
+## Why I'm Asking
+
+All of the work we do was made possible by grants, partners and donors like you. Your support pays for the servers, the staff and the countless hours behind free legal information. 
+
+If our work has helped you, or if you share our vision of a legal system that works for everyone, I hope you'll invest in it today.
+
+Right now, your gift goes twice as far: every donation is matched up to $50,000 through December 31.
+
+
+<div id="give" className="my-8">
+  <ResponsiveIFrame
+    src="https://donate.free.law/forms/2026-match?hideTheme=1&from=iframe&sharingType=formEmbed"
+    title="Donate to Free Law Project"
+    className="w-full h-[1400px] border-0"
+  />
+</div>
+
+<p className="centered-row not-prose my-8 text-center">
+  <a href="https://free.law/2026-match/" className="inline-block font-display font-extrabold text-[1.3rem] px-[2.1rem] py-4 rounded-[.7rem] no-underline bg-[#3e1d40] text-white hover:bg-[#66306a] hover:text-white transition hover:-translate-y-0.5">Open the Donation Form</a>
+</p>
+
+Thank you for being part of this community. Happy holidays.
+
+Michael Lissner<br/> Executive Director
+
+<CaptionedImage imgProps={{ src: "/images/flp-staff-2026.jpeg", alt: "The Free Law Project staff standing together on a staircase" }}>Free Law Project Staff 2026</CaptionedImage>
+
+[ji]: /justice-initiatives/
+[lp]: /justice-initiatives/litigant-portal/
