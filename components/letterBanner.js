@@ -20,19 +20,31 @@ const MONO = 'font-[family-name:var(--font-plex-mono)] font-medium uppercase';
  * director's-letter banner; after that it's the matching-gift banner, which
  * hides itself once that campaign ends.
  *
- * The site is built statically, so the date is checked again in the browser:
- * the switch happens on time even if the site isn't rebuilt.
+ * The site is built statically. The first render uses the build time, so
+ * it matches the saved HTML; the browser then checks its own date, and
+ * switches at the cutoff if the page is left open, so the change happens on
+ * time without a rebuild.
  */
 export default function SiteBanner() {
-  const [showLetter, setShowLetter] = useState(() => letterBannerActive());
+  const [showLetter, setShowLetter] = useState(() => letterBannerActive(BUILD_TIME));
   useEffect(() => {
-    setShowLetter(letterBannerActive());
+    const active = letterBannerActive(new Date());
+    setShowLetter(active);
+    if (!active) return;
+    const msLeft = parseLocalDate(LETTER_BANNER_END, true) - new Date() + 1;
+    // setTimeout fires at once for delays over ~24.8 days, so skip those.
+    if (msLeft > 2 ** 31 - 1) return;
+    const timer = setTimeout(() => setShowLetter(false), msLeft);
+    return () => clearTimeout(timer);
   }, []);
   return showLetter ? <LetterBanner /> : <MatchBanner />;
 }
 
-function letterBannerActive() {
-  return new Date() <= parseLocalDate(LETTER_BANNER_END, true);
+// Set in next.config.js, so the server and the browser see the same value.
+const BUILD_TIME = new Date(Number(process.env.BUILD_TIME) || Date.now());
+
+function letterBannerActive(now) {
+  return now <= parseLocalDate(LETTER_BANNER_END, true);
 }
 
 /**
