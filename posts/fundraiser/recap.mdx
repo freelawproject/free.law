@@ -1,30 +1,55 @@
 ---
 title: Sorry for the Interruption, but RECAP and Free Law Project Need Your Support.
 type: page
+banner: false
 ---
 
 <SimpleDisclosure buttonText={"Where did this tab come from?"}>
-  <p>You use the RECAP extension. RECAP is maintained by Free Law Project, a small non-profit that works to improve the American judicial system.</p>
+  <p>You use the RECAP extension. RECAP is maintained by Free Law Project, a small nonprofit that works to improve the American judicial system.</p>
   <p>Maintaining RECAP is difficult and expensive and we sometimes pop open a tab like this to ask for your support.</p>
   <p>If RECAP has saved you time or money or if you believe in the work we do, we hope you will support us.</p>
   <p>Sorry to interrupt you.</p>
 </SimpleDisclosure>
 
+{/* Text on the left and, from tablets up, Michael's photo on the right */}
+<div className="sm:grid sm:grid-cols-[3fr_2fr] sm:gap-x-4">
+<div className="min-w-0">
 
-<p className="lead">The RECAP extension you have installed is maintained by Free Law Project, a non-profit that works to improve the justice system. This is our website. Once each year we ask for donations so we can continue hosting and enhancing RECAP.</p>
-<p className="lead">The more support you give, the more we are able to do.</p>
+<p className="lead">The RECAP extension you have installed is maintained by Free Law Project, a nonprofit that works to improve the justice system. This is our website. Once each year we ask for donations so we can continue hosting and enhancing RECAP.</p>
+
+<p className="not-prose my-8">
+  <a href="/2026-match/" className="inline-block font-display font-extrabold text-[1.3rem] px-[2.1rem] py-4 rounded-[.7rem] no-underline bg-[#3e1d40] text-white hover:bg-[#66306a] hover:text-white transition hover:-translate-y-0.5">Donate Now</a>
+</p>
+
+The more support you give, the more we are able to do.
 
 We need your support to continue enhancing and maintaining the RECAP system. If RECAP has saved you money or if you believe in what we do, please help us with a tax-deductible donation today.
 
-[//]: # (TODO: Once the 2024 letter is published, uncomment lines 21-26 and remove lines 28-30)
+Know that your donation today will go twice as far: [every donation to Free Law Project is being matched through the end of the year](/2026-match/).
 
-[//]: # (To learn more about our work in 2024, please read our director's annual letter.)
-
-[//]: # (<div className="grid grid-cols-1 sm:grid-cols-2 gap-4">)
-[//]: # (  <WhiteButton href="/fundraiser/2024/" size="lg">Read Our Letter</WhiteButton>)
-[//]: # (  <RedButton href="https://donate.free.law/forms/supportflp" size="lg">Donate Now</RedButton>)
-[//]: # (</div>)
-
-<div className="flex w-full justify-center">
-  <RedButton href="https://donate.free.law/forms/support-recap" size="lg">Donate Now</RedButton>
 </div>
+{/* Hidden on phones, where a small headshot sits beside the signature instead */}
+<div className="hidden sm:block min-w-0 mt-6">
+  <CaptionedImage
+    imgProps={{
+      "src": "/images/fundraiser-2026/michael-lissner.jpeg",
+      "alt": "Michael Lissner, executive director of Free Law Project",
+    }}
+  ><strong>Michael Lissner</strong><br/>Executive Director and Co-Founder, Free Law Project</CaptionedImage>
+</div>
+</div>
+
+<div id="give" className="my-8">
+  <NeonFormEmbed src="https://donate.free.law/forms/share/Rk9STS1FTUJFRFNIQVJJTkctQ09ERTcw" />
+</div>
+
+Trouble with this donation form? [Visit our donation page.](https://donate.free.law/forms/2026-match)
+
+Thank you for your support,
+
+<p className="hidden sm:block">Michael Lissner, executive director and co-founder of Free Law Project</p>
+
+<p className="not-prose flex items-center gap-4 sm:hidden">
+  <img src="/images/team/mike-150x150.jpeg" alt="" className="h-16 w-16 shrink-0 rounded-full border border-gray-300" />
+  <span><strong className="block text-gray-900">Michael Lissner</strong>Executive director and co-founder of Free Law Project</span>
+</p>

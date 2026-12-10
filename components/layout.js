@@ -109,7 +109,7 @@ export function SmallBanner({ title, text, children, hidden }) {
   );
 }
 
-export default function Layout({ children, home, allPosts, flushFooter = false }) {
+export default function Layout({ children, home, allPosts, flushFooter = false, banner = true }) {
   return (
     <div className="text-gray-800 font-display">
       {/* Giving Tuesday Banner */}
@@ -130,8 +130,9 @@ export default function Layout({ children, home, allPosts, flushFooter = false }
         </a>
       </SmallBanner>
 
-      {/* Director's-letter banner, then the 2026 matching-gift banner; the homepage shows a pop-up instead */}
-      {!home && <SiteBanner />}
+      {/* Director's-letter banner, then the 2026 matching-gift banner; the homepage shows a pop-up
+          instead, and a page can turn it off with `banner: false` in its front matter */}
+      {!home && banner && <SiteBanner />}
 
       <Navbar allPosts={allPosts} />
 
