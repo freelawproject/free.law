@@ -4,6 +4,13 @@
     status = 301
     force = true
 
+# 2026 director's letter moved to the blog
+[[redirects]]
+    from = "/fundraiser/2026/"
+    to = "/2026/12/09/directors-letter/"
+    status = 301
+    force = true
+
 # Contributors page merged into the sponsors page
 [[redirects]]
     from = "/thanks/"
