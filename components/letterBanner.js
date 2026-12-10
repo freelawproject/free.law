@@ -13,7 +13,7 @@ const LETTER_URL = '/2026/12/09/directors-letter/';
 // time); after that the matching-gift banner comes back.
 export const LETTER_BANNER_END = '2026-12-16';
 
-const RALEWAY = 'font-[family-name:var(--font-raleway)]';
+const MONO = 'font-[family-name:var(--font-plex-mono)] font-medium uppercase';
 
 /**
  * The banner above the navbar (see Layout). Until LETTER_BANNER_END it's the
@@ -36,34 +36,38 @@ function letterBannerActive() {
 }
 
 /**
- * "An open letter from Michael Lissner" banner. The whole banner links to the
- * letter. It's left off the letter's own page.
+ * "An open letter from Michael Lissner" banner, following the free.law design
+ * in the banner mockups. The whole banner links to the letter. It's left off
+ * the letter's own page.
  */
 export function LetterBanner() {
   const { asPath } = useRouter();
   if (asPath.split(/[?#]/)[0].replace(/\/?$/, '/') === LETTER_URL) return null;
 
+  // Phone layout (from the 390px mockup) below lg; the one-line desktop
+  // layout from xl, with a slightly smaller version in between so it fits.
   return (
     <section aria-label="An open letter from Michael Lissner" className={campaignFontVariables}>
       <Link
         href={LETTER_URL}
-        className="group block bg-white hover:bg-[#FBF8FB] border-b border-[#E5E0E6] text-[#1B1A1F] hover:text-[#1B1A1F] no-underline focus-visible:outline-3 focus-visible:outline-[#B292B5] focus-visible:-outline-offset-4"
+        className="group relative block overflow-hidden bg-white lg:border-l-8 lg:border-[#663367] no-underline text-purple-900 hover:text-purple-900 focus-visible:outline-3 focus-visible:outline-[#B292B5] focus-visible:-outline-offset-4"
       >
-        <span className="max-w-7xl mx-auto px-5 py-[18px] md:py-0 md:px-8 md:h-[100px] grid grid-cols-[76px_1fr] gap-x-4 gap-y-3.5 items-center md:flex md:gap-6">
-          <span className="relative shrink-0 w-[76px] h-[76px] rounded-full overflow-hidden bg-[#EFE6F0]">
-            <Image src={lissnerPhoto} alt="" fill sizes="76px" className="object-cover" />
-          </span>
-          <span className="min-w-0 grow flex flex-col gap-1">
-            <span className={`${RALEWAY} font-extrabold text-xs md:text-sm uppercase tracking-[.12em] text-[#663367]`}>
-              An open letter from Michael Lissner
+        <span className="relative mx-auto flex min-h-[200px] max-w-[1432px] flex-col lg:h-[100px] lg:min-h-0 lg:flex-row lg:items-center lg:gap-6 lg:pl-[192px] lg:pr-8 xl:pr-[49px]">
+          <Image
+            src={lissnerPhoto}
+            alt=""
+            sizes="(min-width: 1024px) 137px, 195px"
+            className="absolute left-[-35px] top-[6px] h-[195px] w-[195px] max-w-none lg:left-[27px] lg:top-[3px] lg:h-[137px] lg:w-[137px]"
+          />
+          <span className="relative flex flex-col gap-2 pl-[107px] pr-4 pt-[30px] lg:min-w-0 lg:grow lg:gap-1 lg:p-0">
+            <span className={`${MONO} text-[10px] tracking-[.12em] text-[#663367] sm:text-xs lg:text-sm xl:text-base xl:tracking-[.14em]`}>
+              <span className="hidden xl:inline">Please read: </span>An open letter from Michael Lissner
             </span>
-            <span className={`${RALEWAY} font-bold text-xl md:text-2xl leading-tight`}>
-              A Legal System That Works for Everyone
+            <span className="font-display text-[26px] font-extrabold leading-none sm:text-[28px] lg:text-[27px] lg:leading-tight xl:text-[31px]">
+              A Legal System That Works for <span className="text-[#663367]">Everyone</span>
             </span>
           </span>
-          <span
-            className={`${RALEWAY} col-span-2 shrink-0 inline-flex items-center justify-center h-11 md:h-[46px] px-7 rounded-md bg-[#663367] group-hover:bg-[#401F41] text-white font-extrabold text-lg`}
-          >
+          <span className="font-display relative mx-5 mb-5 mt-auto flex h-[46px] shrink-0 items-center justify-center rounded-lg bg-purple-900 text-[22px] font-semibold text-white group-hover:bg-purple-800 sm:ml-[107px] sm:mt-4 sm:w-[254px] lg:m-0 lg:inline-flex lg:w-[210px] lg:rounded-md lg:text-lg xl:w-[254px] xl:text-[19px]">
             Read the letter
           </span>
         </span>
