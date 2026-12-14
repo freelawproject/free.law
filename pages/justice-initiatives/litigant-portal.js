@@ -169,6 +169,10 @@ export default function LitigantPortal({ allPostsData }) {
                 housing or finances, so the portal carries what they have already entered from one
                 step to the next.
               </p>
+              <p>
+                Each pilot court will launch its portal with one case type: eviction (tenant and
+                landlord assistance), civil traffic, or adult name change.
+              </p>
             </div>
           </section>
 
@@ -201,10 +205,6 @@ export default function LitigantPortal({ allPostsData }) {
               </p>
             </div>
             <div className="flex flex-col gap-2 text-gray-700">
-              <p className="font-medium text-gray-900">
-                First case types: eviction (landlord and tenant assistance), civil traffic, and
-                adult name change.
-              </p>
               <p>
                 Each court decides what its portal includes, so options vary by court. Where a court
                 can support it, the portal can connect to the court’s e-filing system.
