@@ -1,0 +1,89 @@
+---
+title: "2.2 Million New Pages of Case Law Scanned and Ready on CourtListener"
+date: "2026-12-14"
+tags:
+  - "Case Law"
+  - "Scanning"
+  - "Blackletter"
+  - "CourtListener"
+  - "Announcements"
+author: "William E. Palin"
+excerpt: "Eight years of fully citable case law is now accessible to everyone without subscriptions or paywalls."
+imagePath: "/images/scanned-case-law-now-on-courtlistener/banner.png"
+---
+
+<p className="text-xl italic">Eight Years of Fully Citable Case Law Is Now Accessible to Everyone Without Subscriptions or Paywalls</p>
+
+<p className="lead">Over the course of the last nine months, Free Law Project physically scanned over 2.2 million pages from published books of case law. This constitutes a digital, searchable archive of every U.S. court decision published in the last eight years, and we are thrilled to launch it today. <strong>Combined with our existing library of legal opinions in CourtListener, this forms the largest open archive of U.S. case law ever made available online.</strong></p>
+
+This undertaking furthers our mission to ensure everyone has equitable access to the law. This is important because in the United States, courts don’t just apply the law—they actively interpret it, including narrowing or striking down sections of statutes. Within these pages judges explain their reasoning and shape the meaning of the law. Without open access to this collection, organizations and individuals simply cannot know what’s legal.
+
+And being able to access case law is only part of the problem. Courts publish their opinions on their individual websites, with no official, centralized source. But to actually use an opinion in a legal argument, you must cite the volume and page of the official book where it is published. In most jurisdictions, the official books are published by two for-profit companies, Thomson Reuters (Westlaw) and LexisNexis, and they’re prohibitively expensive to access outside a law firm or university. The only practical way to make those citations public is to scan the books page by page. That’s what we’ve now done and what we will continue to do.
+
+Our goal is case law that is free to read, fully searchable, and comprehensive, including full star pagination.
+
+## What’s in Our Archive
+
+Our scanning project begins in 2018, where the collection originally curated by the [Caselaw Access Project][cap] at Harvard Law School Library ends.
+
+*Here’s what’s in our newly published archive:*
+
+- Every opinion published in West’s major federal reporters and its regional reporters plus American Tribal Law from the end of the Caselaw Access Project until October 2026
+- Over 2.2 million newly scanned pages
+- 535,000+ decisions
+- Opinion text that is fully searchable and machine-parsable, not merely images or PDFs
+- Over 25,000 extracted images that are part of the official reporters
+
+*What was already in Free Law Project’s online library at CourtListener.com:*
+
+- All of the case law made available by the Caselaw Access Project of the Harvard Law School Library
+- Over 2 million court opinions taken directly from different court websites
+- Millions of federal opinions from PACER shared through the RECAP browser extension
+
+*We do not yet include:*
+
+- Materials prior to 2018 that for any reason may be absent from the Harvard Law School Library’s Caselaw Access Project
+- Some new tax law decisions and military court decisions
+- Advance sheets from the last few weeks
+
+The new materials have been ingested into CourtListener, where they are now available to the public via the website, APIs, and bulk data. Because CourtListener has built [connectors to major AI platforms][mcp], this access also extends to people doing legal research with AI tools like Claude.
+
+## How We Did It
+
+To complete this project, we built teams to scan every page of thousands of books of case law. Working for more than nine months, our teams meticulously scanned over 2.2 million pages.
+
+Scanning was only the first step. Because the publishers include some analysis of the cases, we also created [Blackletter][blackletter], a specialized machine learning tool, to review every scanned page and remove potentially copyrighted editorial material. Our team then used AI vision models and [two-pass verification][two-pass] to convert the scans into machine-readable text and process the text for formatting and more. Finally, we put the materials into CourtListener, where they are now available.
+
+Human verification was a vital part of this process. This included reviewing anything that didn’t scan properly, checking for inaccuracies, and reviewing redactions. We knew it was important to redact any potentially copyrighted material—but we also knew how damaging over-redactions can be, so we worked to be careful in both directions.
+
+In addition to our staff, volunteers from across the country helped review scanned documents during the final data cleanup. We had over 100 volunteers give their time in November and December as we verified and cleaned up the dataset prior to launch.
+
+## What’s Next
+
+In the coming months and years, Free Law Project plans to continue its work on case law by:
+
+- **Auditing our library.** We’re conducting an audit to ensure our full library has every published U.S. court decision from 1658 to 2026.
+- **Scanning on an ongoing basis.** We will keep updating case law materials with additional scans as soon as new reporters are published. New cases come out every day, and our Juriscraper and RECAP initiatives gather this data in real time. We will supplement scraped opinions by continuing to scan books.
+- **Scanning additional case law.** We’ll add new material that hasn’t been as widely collected, such as lower court decisions, territorial case law, and unpublished content, much of which has never before been digitized. Some courts still have not digitized the entirety of their case law, and we aim to help them do so.
+- **Encouraging courts to upload decisions directly into CourtListener.** The Tennessee Workers’ Compensation court [uploads][tn-wc] its decisions to CourtListener, and we aim to work with other courts to do so as well.
+- **Advocating for [neutral citations][neutral-citations],** which would allow people to cite case law without accessing the published reporters. Many states [already do this][adopted].
+
+## Gratitude
+
+This milestone was made possible by countless people, far more than we could name in one blog post. But a few groups were especially instrumental:
+
+- The law librarians who worked closely with Free Law Project for years to make this project a reality, especially those who partnered with our scanning teams at multiple law libraries.
+- The University at Buffalo School of Law, Stanford Law School, and HeinOnline for their help on the project.
+- Both of our scanning teams, who brought care and perseverance to the work every day.
+- The 100+ volunteers who gave their time to data review and cleanup, many of them over Thanksgiving.
+- Our funders and donors, whose support made all of this work possible.
+
+To everyone who contributed: thank you. Because of you, this enormous library of case law is now freely available to anyone.
+
+[cap]: https://case.law/
+[mcp]: https://wiki.free.law/c/courtlistener/help/api/mcp/using-the-courtlistener-mcp-in-claude-chatgpt-and-other-ai-assistants
+[blackletter]: https://github.com/freelawproject/blackletter
+[two-pass]: https://en.wikipedia.org/wiki/Two-pass_verification
+[tn-wc]: /2022/08/02/maine-supreme-and-tennessee-workers-comp/
+[neutral-citations]: /advocacy/neutral-citations/
+[adopted]: https://guides.law.sc.edu/universalcitation/adoptedby
