@@ -24,7 +24,7 @@ export default function JusticeInitiatives({ allPostsData }) {
         {generateNextSeo({
           title: 'Justice Initiatives',
           description:
-            'Justice Initiatives puts Free Law Project’s open legal data to work for people the legal system underserves: self-represented litigants, public defenders, and the organizations that support them.',
+            'Justice Initiatives puts Free Law Project’s open legal data to work for people the legal system underserves: self-represented litigants and public defenders.',
           openGraph: {
             type: 'website',
             url: 'https://free.law/justice-initiatives/',
@@ -45,10 +45,10 @@ export default function JusticeInitiatives({ allPostsData }) {
           title="Built on open legal data. Built for people who need it most."
         >
           <p className="text-lg md:text-xl leading-relaxed max-w-3xl">
-            Free Law Project has spent years making court records open to everyone. In the Justice
-            Initiatives division, we put that foundation to work for people the legal system
-            underserves: those going to court without a lawyer, the public defenders carrying heavy
-            caseloads, and the organizations that support them.
+            Free Law Project has spent years making U.S. court records open to everyone. In the
+            Justice Initiatives division, we put that foundation to work for people the legal system
+            underserves: those going to court without a lawyer and public defenders carrying heavy
+            caseloads.
           </p>
           <div className="flex flex-wrap gap-3 pt-2">
             <GreenButton href="#work" onDark>
@@ -67,31 +67,28 @@ export default function JusticeInitiatives({ allPostsData }) {
             className="py-16 md:py-20 flex flex-col gap-10"
           >
             <SectionIntro id="work-heading" title="What we’re building">
-              <p>We have two main focus areas now.</p>
+              <p>We are building two tools now.</p>
             </SectionIntro>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <Card as="article">
                 <div className="flex flex-wrap gap-2">
-                  <StatusBadge variant="piloting">Now Piloting</StatusBadge>
+                  <StatusBadge variant="piloting">Now piloting</StatusBadge>
                   <StatusBadge variant="award">2025 AWS Imagine Grant winner</StatusBadge>
                 </div>
                 <h3 className="text-2xl font-semibold text-gray-900">Litigant Portal</h3>
                 <p className="leading-relaxed text-gray-700 grow">
-                  A guide through civil court for people who show up alone. The Litigant Portal
-                  provides court-reviewed, structured, and interactive workflows that help
-                  self-represented litigants understand their rights and remedies, prepare the
-                  correct forms, and act on their decisions. It is grounded in real law, fully
-                  usable with or without AI, mobile first, accessible, and open source. We host the
-                  platform; partner courts link to it from their websites, lend their name and
-                  branding, and provide the content. We are developing it now with four pilot
-                  courts.
+                  The Litigant Portal helps people without a lawyer understand their civil case,
+                  prepare what the court needs, and stay on top of what comes next. Each portal
+                  carries a partner court’s name, and court staff provide and review its content. It
+                  is free to litigants, works with or without AI, and is open source. We are
+                  developing it with four pilot courts and plan to launch publicly in early 2027.
                 </p>
                 <Link
                   href="/justice-initiatives/litigant-portal/"
                   className="font-medium text-green-700 underline underline-offset-4 hover:text-green-800"
                 >
-                  About Litigant Portal
+                  About the Litigant Portal
                 </Link>
               </Card>
 
@@ -101,9 +98,8 @@ export default function JusticeInitiatives({ allPostsData }) {
                 </div>
                 <h3 className="text-2xl font-semibold text-gray-900">Defender Portal</h3>
                 <p className="leading-relaxed text-gray-700 grow">
-                  A platform built specifically for public defenders. We start by listening to
-                  defenders, then shape the technology around how their offices actually work. We
-                  are gathering requirements and raising funds now.
+                  A platform for public defenders, designed around how their offices work. We are
+                  talking with defenders, gathering requirements, and raising funds now.
                 </p>
                 <a
                   href="https://docs.google.com/forms/d/e/1FAIpQLSfnfOm1BTEwkDr8x4lUlAe5ysKd8CjE8ID7P86FbF0dvRJPVg/viewform"
@@ -124,8 +120,7 @@ export default function JusticeInitiatives({ allPostsData }) {
                   <p className="leading-relaxed text-gray-700">
                     U.S.-based nonprofit legal services organizations can apply for a no-cost Free
                     Law Project group membership. Their staff get CourtListener member features to
-                    research and track cases for the clients they serve, and the membership supports
-                    our mission.
+                    research and track cases for their clients.
                   </p>
                   <Link
                     href="/membership/"
@@ -138,10 +133,10 @@ export default function JusticeInitiatives({ allPostsData }) {
                 <div id="advocacy" className="flex flex-col gap-3">
                   <h4 className="text-xl font-medium text-gray-900">Policy and advocacy</h4>
                   <p className="leading-relaxed text-gray-700">
-                    We work to make the legal system better by changing it from within. Among our
-                    initiatives are legislation to make PACER free, early research into a FOIA-like
-                    law for the federal judicial branch, court-by-court efforts to open legal data,
-                    and pushes to support public access to court&nbsp;records.
+                    We push for policy changes that open court records to the public. Our work
+                    includes supporting legislation to make PACER free, early research into a
+                    FOIA-like law for the federal judiciary, and court-by-court efforts to open
+                    legal&nbsp;data.
                   </p>
                 </div>
               </div>
@@ -152,40 +147,36 @@ export default function JusticeInitiatives({ allPostsData }) {
         <section aria-labelledby="principles-heading" className="bg-white border-y border-gray-200">
           <MainColumn>
             <div className="py-16 md:py-20 flex flex-col gap-10">
-              <SectionIntro id="principles-heading" title="How we build">
+              <SectionIntro id="principles-heading" title="Our guiding principles">
                 <p>
-                  These principles began with the Litigant Portal and now guide everything we build.
-                  The people using our tools are often in high-stakes moments with little support,
-                  and we design every decision with them in mind.
+                  These principles started with the Litigant Portal, but now apply across all
+                  Justice Initiatives projects. For each project, we research the specific needs of
+                  the people who will use it and design around what we learn.
                 </p>
               </SectionIntro>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 md:gap-x-12">
                 <Principle title="Trust comes first">
-                  Our tools carry the name and credibility of our partner courts. We stay neutral
-                  and honest: we tell people what they need to hear, deliver hard truths gently, and
-                  never obscure consequences.
+                  People use our tools at high-stakes moments, and our partners put their names on
+                  them. We stay neutral and are direct about consequences, including bad news.
                 </Principle>
                 <Principle title="Reduce harm">
-                  A missed deadline or an incomplete form can change a life. We flag deadlines
-                  clearly, explain consequences, define legal terms, and offer clear paths to legal
-                  aid and court help.
+                  A missed deadline or an incomplete form can cost someone their case. We flag
+                  deadlines clearly, define legal terms, and point people to legal aid and court
+                  self-help resources.
                 </Principle>
-                <Principle title="Follow the user’s story">
-                  We design around real situations, starting with the event that brought someone to
-                  court. People see where they are, what matters now, and what comes next.
+                <Principle title="Start from what happened">
+                  We design around the event that brought someone to court, such as an eviction
+                  notice or a collection lawsuit, and show them the next step from there.
                 </Principle>
                 <Principle title="Show your work">
-                  We explain our reasoning in plain language and link to the rules behind it. We
-                  never cite a case, rule, or statute that doesn’t exist. When we don’t have a valid
-                  source, we say so.
+                  Our tools link each explanation to the statute, rule, or court page it comes from,
+                  so people can check it themselves.
                 </Principle>
                 <Principle title="Information, not advice">
-                  We tell people what they can do, not what they should do. Compliance with
-                  unauthorized practice of law rules is non-negotiable.
+                  We explain people’s options and the steps for each, without recommending a choice.
                 </Principle>
-                <Principle title="AI multiplies, it doesn’t gate">
-                  Every tool works with AI turned off. AI makes our tools more responsive, but it is
-                  not the foundation of access.
+                <Principle title="Usable with or without AI">
+                  Every tool can be used without AI.
                 </Principle>
               </div>
             </div>
@@ -204,7 +195,7 @@ export default function JusticeInitiatives({ allPostsData }) {
                 </h2>
                 <p className="text-lg leading-relaxed text-gray-700">
                   We want to hear from courts interested in a pilot, public defender offices, legal
-                  aid organizations, and funders who invest in lasting public infrastructure.
+                  aid organizations, and funders who want to support this work.
                 </p>
               </div>
               <div className="flex flex-wrap gap-3">

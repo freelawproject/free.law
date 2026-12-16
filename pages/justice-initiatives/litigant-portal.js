@@ -26,11 +26,11 @@ const stages = [
   },
   {
     name: 'Prepare',
-    text: 'They get the right forms and a plain explanation of how the process works, with guidance on the procedural steps that trip people up. They can use a guided interview, fill out a PDF or paper form, or get AI help, and what they shared earlier carries forward.',
+    text: 'They get the right forms and a plain explanation of how the process works, with guidance on the procedural steps that trip people up. They can use a guided interview, fill out a PDF or paper form, or get AI help.',
   },
   {
     name: 'Act',
-    text: 'They see their deadlines and next steps, with reminders and follow-up: where and how to file, courthouse hours, and when to reach out to legal aid or an attorney. A missed deadline can end a case before anyone looks at the merits, so this stage matters as much as the first two.',
+    text: 'They see their deadlines and next steps, with reminders and follow-up: where and how to file, courthouse hours, and when to reach out to legal aid or an attorney.',
   },
 ];
 
@@ -57,7 +57,7 @@ const roadmap = [
   },
   {
     when: 'Next',
-    text: 'Public launch with pilot courts for eviction, civil traffic, and adult name change cases, late 2026 to early 2027.',
+    text: 'Public launch with pilot courts for eviction, civil traffic, and adult name change cases, early 2027.',
     border: 'border-gray-400',
   },
   {
@@ -94,8 +94,7 @@ export default function LitigantPortal({ allPostsData }) {
           eyebrow={
             <div className="flex flex-wrap items-center gap-3">
               <p className="text-sm font-medium tracking-widest uppercase">Litigant Portal</p>
-              <StatusBadge variant="onDark">Now Piloting</StatusBadge>
-              <StatusBadge variant="onDark">2025 AWS Imagine Grant winner</StatusBadge>
+              <StatusBadge variant="onDark">Now piloting</StatusBadge>
             </div>
           }
           title="A guide through civil court for people who show up alone."
@@ -103,11 +102,11 @@ export default function LitigantPortal({ allPostsData }) {
           <p className="text-lg md:text-xl leading-relaxed max-w-3xl">
             The Litigant Portal helps people without a lawyer understand their civil case, prepare
             what the court needs, and stay on top of what comes next. Each portal carries a partner
-            court’s name, and the court’s own experts provide its content.
+            court’s name, and court staff provide and review its content.
           </p>
           <div className="flex flex-wrap gap-3 pt-2">
             <GreenButton href="#for-courts" onDark>
-              For courts: bring the Litigant Portal to your court
+              Information for courts
             </GreenButton>
           </div>
         </JIHero>
@@ -134,12 +133,12 @@ export default function LitigantPortal({ allPostsData }) {
                 </h2>
               </div>
               <p className="text-lg leading-relaxed text-gray-700 md:flex-1">
-                In 2025, the Litigant Portal was{' '}
+                In December 2025, we were{' '}
                 <a href="/2025/12/03/aws-imagine-grant-winner/" className={linkClasses}>
-                  selected for an AWS Imagine Grant
-                </a>
-                . The award brings funding, technical support from AWS, and help with outreach, so
-                we can build faster and reach more courts and the people they serve.
+                  named a winner of the 2025 AWS Imagine Grant for Nonprofits
+                </a>{' '}
+                for our work on the Litigant Portal. The award includes $150,000 in unrestricted
+                funding, AWS credits, and work with AWS technical specialists.
               </p>
             </div>
           </section>
@@ -149,7 +148,7 @@ export default function LitigantPortal({ allPostsData }) {
             className="pt-16 md:pt-20 flex flex-col md:flex-row gap-6 md:gap-16"
           >
             <div className="md:w-1/3">
-              <SectionIntro id="why-heading" title="Why this matters" />
+              <SectionIntro id="why-heading" title="Who it’s for" />
             </div>
             <div className="md:flex-1 flex flex-col gap-4 text-lg leading-relaxed text-gray-700">
               <p>
@@ -159,23 +158,27 @@ export default function LitigantPortal({ allPostsData }) {
                 </a>
                 ). These litigants are facing eviction, debt collection, wage garnishment, and other
                 matters that can upend a household, often without knowing the rules, deadlines, or
-                consequences that apply. A missed deadline can mean a default judgment. The wrong
+                consequences that apply. A missed deadline can mean a default judgment, or the wrong
                 form can get a case dismissed.
               </p>
               <p>
-                Many of the people we serve reach the internet only through a smartphone. Court is
-                rarely the only thing on their plate. Many are working, caring for children, or
-                facing unstable finances or housing at the same time. The Litigant Portal is built
-                for those conditions.
+                Many people facing a legal issue start their research on a phone. For some, a mobile
+                device is their only access to the internet. The Litigant Portal is designed mobile
+                first, with plain-language explanations throughout. We know a court case competes
+                for people’s time and attention with work, child care, and sometimes unstable
+                housing or finances, so the portal carries what they have already entered from one
+                step to the next.
+              </p>
+              <p>
+                Each pilot court will launch its portal with one case type: eviction (tenant and
+                landlord assistance), civil traffic, or adult name change.
               </p>
             </div>
           </section>
 
           <section aria-labelledby="how-heading" className="py-16 md:py-20 flex flex-col gap-10">
             <SectionIntro id="how-heading" title="How it’s designed to work">
-              <p>
-                The Litigant Portal follows the path a litigant actually takes, in three stages.
-              </p>
+              <p>The Litigant Portal is organized in three stages that match how a case unfolds.</p>
             </SectionIntro>
             <ol className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {stages.map((stage, i) => (
@@ -193,19 +196,15 @@ export default function LitigantPortal({ allPostsData }) {
                 AI optional
               </p>
               <h3 className="text-xl font-semibold text-gray-900">
-                Two ways through, one source of content
+                Guided steps or an AI assistant
               </h3>
               <p className="leading-relaxed text-gray-700">
-                People can browse topics and work through guided steps on their own, or describe
-                their situation in their own words to an AI assistant. Both paths draw on the same
-                court-provided content, and people can turn to the AI assistant at any point.
+                People can work through guided steps, describe their situation to an AI assistant in
+                their own words, or move back and forth between the two. Both paths draw on the same
+                court-provided content.
               </p>
             </div>
             <div className="flex flex-col gap-2 text-gray-700">
-              <p className="font-medium text-gray-900">
-                First case types: eviction (landlord and tenant assistance), civil traffic, and
-                adult name change.
-              </p>
               <p>
                 Each court decides what its portal includes, so options vary by court. Where a court
                 can support it, the portal can connect to the court’s e-filing system.
@@ -223,20 +222,27 @@ export default function LitigantPortal({ allPostsData }) {
               <div className="md:flex-1 flex flex-col gap-4 text-lg leading-relaxed text-gray-700">
                 <p>
                   Lawyers judge legal information partly by where it comes from: a statute, a court
-                  rule, a published opinion. People without lawyers rarely get that signal online.
-                  Search results mix court pages with ads, outdated forms, and advice from
-                  strangers.
+                  rule, a published opinion. Someone without a lawyer searching online often can’t
+                  tell which results come from the court and which are ads, outdated forms, or
+                  advice from strangers.
                 </p>
                 <p>
                   Partner courts link to their Litigant Portal from their own websites. Each portal
-                  carries the court’s name and branding, and the court’s own experts provide and
-                  review its content, while Free Law Project hosts and maintains the platform.
-                  People arrive from a source they already trust, and they can see that the guidance
-                  comes from the court that will hear their case.
+                  carries the court’s name and branding, and court staff provide and review its
+                  content, while Free Law Project hosts and maintains the platform. Litigants reach
+                  the portal from their court’s website, so they know the information comes from the
+                  court hearing their case.
                 </p>
                 <p>
-                  The portal does not replace courts, legal aid organizations, or attorneys. It
-                  extends their reach, so more people get accurate, consistent help.
+                  When someone needs more than information, the portal points them to resources
+                  their court has chosen, such as legal aid, the local bar association, or the
+                  court’s self-help center.
+                </p>
+                <p>
+                  The portal is free to litigants. During the pilot, it is also free to partner
+                  courts, with costs covered by philanthropic funding and by Free Law Project. We
+                  build it as an open-source nonprofit project to keep long-term costs low for
+                  courts.
                 </p>
               </div>
             </div>
@@ -248,30 +254,26 @@ export default function LitigantPortal({ allPostsData }) {
             aria-labelledby="commitments-heading"
             className="py-16 md:py-20 flex flex-col gap-10"
           >
-            <SectionIntro id="commitments-heading" title="Our design commitments">
-              <p>These commitments shape every decision we make about the portal.</p>
-            </SectionIntro>
+            <SectionIntro id="commitments-heading" title="Our design commitments"></SectionIntro>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 md:gap-x-12">
               <Principle title="Grounded in real law">
-                Every answer traces back to actual statutes, rules, and court procedures. The portal
-                never cites authority that doesn’t exist.
+                Answers draw on the statutes, rules, and procedures each partner court provides, and
+                cite them.
               </Principle>
               <Principle title="Usable with or without AI">
-                AI makes the experience easier, but nobody depends on it to get through their case.
-                Every workflow works with AI turned off.
+                Every workflow can be completed without the AI assistant.
               </Principle>
               <Principle title="Information, not advice">
-                The portal tells people what they can do, not what they should do. Limits on legal
-                advice are built into the system, not left to a disclaimer.
+                The portal explains people’s options and the steps for each. It does not recommend a
+                choice, and the AI assistant is designed to decline when asked to.
               </Principle>
-              <Principle title="Guide, don’t teach">
+              <Principle title="Focused on the next step">
                 People don’t need to understand the whole legal system to finish their matter. The
-                portal shows where they are, what matters now, and what comes next.
+                portal shows them the step in front of them and what follows.
               </Principle>
-              <Principle title="Mobile first, accessible always">
-                Most people we serve will use the portal on a phone, often on a slow connection. It
-                meets WCAG 2.2 AA standards and is written in plain language and tested for
-                readability.
+              <Principle title="Built for phones and accessibility">
+                We design every screen for a phone before a desktop. It is built to WCAG 2.2 AA
+                standards, written in plain language, and tested for readability.
               </Principle>
               <Principle title="Open source">
                 Licensed under AGPL-3.0 and{' '}
@@ -294,10 +296,7 @@ export default function LitigantPortal({ allPostsData }) {
           <MainColumn>
             <div className="py-16 md:py-20 flex flex-col gap-10">
               <SectionIntro id="pilots-heading" title="Pilot courts">
-                <p>
-                  We are developing the Litigant Portal with four pilot courts in four states. Each
-                  provides the subject-matter expertise and content for its portal.
-                </p>
+                <p>We are developing the Litigant Portal with four pilot courts in four states.</p>
               </SectionIntro>
               <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                 {pilotCourts.map((pilot) => (
