@@ -44,7 +44,7 @@ export default function Post({ postData, allPostsData }) {
     openGraph.images = [{ url: 'https://free.law' + postData.imagePath }];
   }
   return (
-    <Layout allPosts={allPostsData} home={false}>
+    <Layout allPosts={allPostsData} home={false} banner={postData.banner !== false}>
       <Head>
         {generateNextSeo({
           title: postData.title,
