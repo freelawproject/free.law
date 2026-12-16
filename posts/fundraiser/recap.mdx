@@ -17,15 +17,22 @@ banner: false
 
 <p className="lead">The RECAP extension you have installed is maintained by Free Law Project, a nonprofit that works to improve the justice system. This is our website. Once each year we ask for donations so we can continue hosting and enhancing RECAP.</p>
 
+{/* The match line, the match form and the link to the campaign page go away on their own after Dec 31 */}
 <p className="not-prose my-8">
-  <a href="/2026-match/" className="inline-block font-display font-extrabold text-[1.3rem] px-[2.1rem] py-4 rounded-[.7rem] no-underline bg-[#3e1d40] text-white hover:bg-[#66306a] hover:text-white transition hover:-translate-y-0.5">Donate Now</a>
+  <DuringMatchCampaign after={<a href="https://donate.free.law/forms/support-recap" className="inline-block font-display font-extrabold text-[1.3rem] px-[2.1rem] py-4 rounded-[.7rem] no-underline bg-[#3e1d40] text-white hover:bg-[#66306a] hover:text-white transition hover:-translate-y-0.5">Donate Now</a>}>
+    <a href="/2026-match/" className="inline-block font-display font-extrabold text-[1.3rem] px-[2.1rem] py-4 rounded-[.7rem] no-underline bg-[#3e1d40] text-white hover:bg-[#66306a] hover:text-white transition hover:-translate-y-0.5">Donate Now</a>
+  </DuringMatchCampaign>
 </p>
 
 The more support you give, the more we are able to do.
 
 We need your support to continue enhancing and maintaining the RECAP system. If RECAP has saved you money or if you believe in what we do, please help us with a tax-deductible donation today.
 
+<DuringMatchCampaign>
+
 Know that your donation today will go twice as far: [every donation to Free Law Project is being matched through the end of the year](/2026-match/).
+
+</DuringMatchCampaign>
 
 </div>
 {/* Hidden on phones, where a small headshot sits beside the signature instead */}
@@ -39,11 +46,18 @@ Know that your donation today will go twice as far: [every donation to Free Law 
 </div>
 </div>
 
+<DuringMatchCampaign>
+
 <div id="give" className="my-8">
-  <NeonFormEmbed src="https://donate.free.law/forms/share/Rk9STS1FTUJFRFNIQVJJTkctQ09ERTcw" />
+  {/* browserOnly, so Neon's script isn't loaded once the campaign is over */}
+  <DuringMatchCampaign browserOnly>
+    <NeonFormEmbed src="https://donate.free.law/forms/share/Rk9STS1FTUJFRFNIQVJJTkctQ09ERTcw" />
+  </DuringMatchCampaign>
 </div>
 
 Trouble with this donation form? [Visit our donation page.](https://donate.free.law/forms/2026-match)
+
+</DuringMatchCampaign>
 
 Thank you for your support,
 
